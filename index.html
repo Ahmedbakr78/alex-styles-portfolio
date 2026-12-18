@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Styles - Graphic Designer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Alex&nbsp;Styles</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="#about" data-tip="Learn about Alex">About</a></li>
+        <li><a href="#portfolio" data-tip="Browse projects">Portfolio</a></li>
+        <li><a href="#contact" data-tip="Get in touch">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="about reveal">
+      <h1>Hi, I'm Alex - graphic designer</h1>
+      <p>I craft bold brand identities, editorial layouts and playful illustrations.
+         8 years of experience, 60+ happy clients.</p>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <h2>Selected work</h2>
+      <div class="grid">
+        <article class="thumb reveal" data-title="Citrus &amp; Co branding" data-desc="Full brand identity: logo, palette and packaging for a juice startup."><div class="thumb-art art-1"></div><h3>Citrus &amp; Co branding</h3></article>
+        <article class="thumb reveal" data-title="Metro zine cover" data-desc="Editorial design for an urban culture zine - typography-driven cover."><div class="thumb-art art-2"></div><h3>Metro zine cover</h3></article>
+        <article class="thumb reveal" data-title="Wave poster series" data-desc="Three-poster series exploring rhythm and repetition in print."><div class="thumb-art art-3"></div><h3>Wave poster series</h3></article>
+        <article class="thumb reveal" data-title="Kite festival identity" data-desc="Playful visual identity for the annual kite festival - logo and signage."><div class="thumb-art art-4"></div><h3>Kite festival identity</h3></article>
+      </div>
+    </section>
+
+    <!-- Project detail modal -->
+    <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal-content">
+        <button type="button" class="modal-close" aria-label="Close dialog">&times;</button>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+
+
+    <section id="contact" class="contact reveal">
+      <h2>Let's work together</h2>
+      <form>
+        <label>Name <input type="text" name="name" placeholder="Your name" /></label>
+        <label>Email <input type="email" name="email" placeholder="you@example.com" /></label>
+        <label>Message <textarea name="message" rows="4" placeholder="Tell me about your project"></textarea></label>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Alex Styles</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
